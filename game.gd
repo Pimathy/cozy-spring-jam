@@ -6,3 +6,7 @@ var title
 func _ready():
 	title = TITLE_SCREEN.instantiate()
 	add_child(title)
+
+func _start_game_pressed():
+	# do the start game thing, for now only closes the game
+	get_tree().quit()
