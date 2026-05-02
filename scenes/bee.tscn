@@ -1,6 +1,6 @@
-[gd_scene format=3 uid="uid://cp4sautdoge7j"]
+[gd_scene format=3 uid="uid://dykx01d68tar8"]
 
-[ext_resource type="Script" uid="uid://df5h3ucu5gl6j" path="res://scripts/first_decision_character.gd" id="1_ax6ka"]
+[ext_resource type="Script" uid="uid://df5h3ucu5gl6j" path="res://scripts/characters_path.gd" id="1_ax6ka"]
 [ext_resource type="Texture2D" uid="uid://bgmds6hs2bjbn" path="res://assets/test-bees.png" id="1_lya3d"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ax6ka"]
@@ -19,7 +19,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ax6ka"]
-size = Vector2(157, 95)
+size = Vector2(192, 95)
 
 [node name="Bee" type="Area2D" unique_id=1293143874]
 script = ExtResource("1_ax6ka")
@@ -30,5 +30,5 @@ scale = Vector2(0.29142854, 0.24571426)
 sprite_frames = SubResource("SpriteFrames_aixi6")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1666733946]
-position = Vector2(-33.5, 1.5)
+position = Vector2(-51, 1.5)
 shape = SubResource("RectangleShape2D_ax6ka")
