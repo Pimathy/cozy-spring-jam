@@ -1,7 +1,10 @@
 [gd_scene format=3 uid="uid://dtr1hv6bsqnd6"]
 
 [ext_resource type="Texture2D" uid="uid://cyavadqmyhkpr" path="res://assets/main_character_move.png" id="1_48ufq"]
-[ext_resource type="Script" uid="uid://c6gnjooi2kiwj" path="res://scripts/main_character.gd" id="1_ig48j"]
+[ext_resource type="Script" uid="uid://cmnqpiqc2fxfg" path="res://scripts/main_character.gd" id="1_ig48j"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ig48j"]
+size = Vector2(133, 185)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nrcqd"]
 atlas = ExtResource("1_48ufq")
@@ -93,8 +96,12 @@ animations = [{
 "speed": 5.0
 }]
 
-[node name="MainCharacter" type="Node2D" unique_id=1245988881]
+[node name="MainCharacter" type="CharacterBody2D" unique_id=1922280954]
 script = ExtResource("1_ig48j")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=925184217]
+position = Vector2(66.5, 232.5)
+shape = SubResource("RectangleShape2D_ig48j")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1375456009]
 position = Vector2(27, 233)
