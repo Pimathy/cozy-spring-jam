@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://d2o88hjerehqn"]
+
+[ext_resource type="Texture2D" uid="uid://b74be813qnm6v" path="res://assets/test_background.png" id="1_8r3iy"]
+[ext_resource type="Script" uid="uid://t78877l8ggk2" path="res://scripts/moving_background.gd" id="1_hsi3f"]
+[ext_resource type="PackedScene" uid="uid://dtr1hv6bsqnd6" path="res://scenes/main_character.tscn" id="2_bofkp"]
+[ext_resource type="PackedScene" uid="uid://cp4sautdoge7j" path="res://scenes/first_decision_character.tscn" id="3_bq38n"]
+
+[node name="Play" type="Node2D" unique_id=1842588023]
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=636393868]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1936359492]
+script = ExtResource("1_hsi3f")
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=303540810]
+position = Vector2(882, 173)
+scale = Vector2(2.9433334, 1.0608308)
+texture = ExtResource("1_8r3iy")
+
+[node name="MainCharacter" parent="." unique_id=1245988881 instance=ExtResource("2_bofkp")]
+position = Vector2(100, -11)
+
+[node name="Bee" parent="." unique_id=1985334082 instance=ExtResource("3_bq38n")]
+position = Vector2(1540, 217)
