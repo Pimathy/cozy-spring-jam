@@ -17,12 +17,12 @@ process_mode = 1
 
 [node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1936359492]
 position = Vector2(0, 7)
-motion_mirroring = Vector2(3765, 0)
+motion_mirroring = Vector2(1625, 0)
 script = ExtResource("1_hsi3f")
 
 [node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=303540810]
-position = Vector2(1882.8333, 173)
-scale = Vector2(2.9419267, 1)
+position = Vector2(812.49994, 173.5)
+scale = Vector2(1.2695313, 1.0027777)
 texture = ExtResource("3_j27tm")
 
 [node name="MainCharacter" parent="." unique_id=1245988881 instance=ExtResource("2_bofkp")]
@@ -30,9 +30,11 @@ process_mode = 1
 position = Vector2(74, 241)
 
 [node name="Bee" parent="." unique_id=1293143874 instance=ExtResource("5_j27tm")]
+process_mode = 1
 position = Vector2(867, 247)
 
 [node name="Bear" parent="." unique_id=566187409 instance=ExtResource("6_1o7w5")]
+process_mode = 1
 position = Vector2(1644, 244)
 
 [node name="First_question" type="CanvasLayer" parent="." unique_id=595898812]
@@ -67,5 +69,66 @@ offset_right = 404.0
 offset_bottom = 201.0
 text = "NO"
 
-[connection signal="pressed" from="First_question/Yes" to="." method="_on_yes_pressed"]
-[connection signal="pressed" from="First_question/No" to="." method="_on_no_pressed"]
+[node name="Second_question" type="CanvasLayer" parent="." unique_id=2033075055]
+process_mode = 3
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="Second_question" unique_id=1829701015]
+offset_right = 644.0
+offset_bottom = 365.0
+color = Color(0, 0, 0, 0.14117648)
+
+[node name="Label" type="Label" parent="Second_question" unique_id=1118707123]
+offset_left = 188.0
+offset_top = 22.0
+offset_right = 436.0
+offset_bottom = 80.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 42
+text = "QUESTION 2"
+
+[node name="Yes" type="Button" parent="Second_question" unique_id=948361236]
+offset_left = 196.0
+offset_top = 102.0
+offset_right = 404.0
+offset_bottom = 141.0
+text = "YES"
+
+[node name="No" type="Button" parent="Second_question" unique_id=1727505621]
+offset_left = 196.0
+offset_top = 162.0
+offset_right = 404.0
+offset_bottom = 201.0
+text = "NO"
+
+[node name="Third_question" type="CanvasLayer" parent="." unique_id=1083726567]
+process_mode = 3
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="Third_question" unique_id=345999511]
+offset_right = 644.0
+offset_bottom = 365.0
+color = Color(0, 0, 0, 0.14117648)
+
+[node name="Label" type="Label" parent="Third_question" unique_id=220243029]
+offset_left = 188.0
+offset_top = 22.0
+offset_right = 436.0
+offset_bottom = 80.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 42
+text = "QUESTION 3"
+
+[node name="Yes" type="Button" parent="Third_question" unique_id=927033682]
+offset_left = 196.0
+offset_top = 102.0
+offset_right = 404.0
+offset_bottom = 141.0
+text = "YES"
+
+[node name="No" type="Button" parent="Third_question" unique_id=1970425880]
+offset_left = 196.0
+offset_top = 162.0
+offset_right = 404.0
+offset_bottom = 201.0
+text = "NO"
