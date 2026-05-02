@@ -25,7 +25,7 @@ texture = ExtResource("1_8r3iy")
 
 [node name="MainCharacter" parent="." unique_id=1245988881 instance=ExtResource("2_bofkp")]
 process_mode = 1
-position = Vector2(100, -4)
+position = Vector2(61, 232)
 
 [node name="Bee" parent="." unique_id=1985334082 instance=ExtResource("3_bq38n")]
 process_mode = 1

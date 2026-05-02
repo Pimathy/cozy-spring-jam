@@ -10,13 +10,13 @@ size = Vector2(133, 185)
 atlas = ExtResource("1_48ufq")
 region = Rect2(0, 0, 128, 128)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_wmkwl"]
-atlas = ExtResource("1_48ufq")
-region = Rect2(0, 0, 128, 128)
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_uvl38"]
 atlas = ExtResource("1_48ufq")
 region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wmkwl"]
+atlas = ExtResource("1_48ufq")
+region = Rect2(0, 0, 128, 128)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2q423"]
 atlas = ExtResource("1_48ufq")
@@ -29,10 +29,6 @@ region = Rect2(384, 0, 128, 128)
 [sub_resource type="AtlasTexture" id="AtlasTexture_jw0ju"]
 atlas = ExtResource("1_48ufq")
 region = Rect2(512, 0, 128, 128)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_2v62t"]
-atlas = ExtResource("1_48ufq")
-region = Rect2(640, 0, 128, 128)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_wcpx6"]
 atlas = ExtResource("1_48ufq")
@@ -50,6 +46,10 @@ region = Rect2(1024, 0, 128, 128)
 atlas = ExtResource("1_48ufq")
 region = Rect2(1152, 0, 128, 128)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_2v62t"]
+atlas = ExtResource("1_48ufq")
+region = Rect2(640, 0, 128, 128)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_1vudk"]
 animations = [{
 "frames": [{
@@ -62,10 +62,10 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_wmkwl")
+"texture": SubResource("AtlasTexture_uvl38")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_uvl38")
+"texture": SubResource("AtlasTexture_wmkwl")
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_2q423")
@@ -75,9 +75,6 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_jw0ju")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_2v62t")
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_wcpx6")
@@ -90,6 +87,15 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_qthh5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2v62t")
+}, {
+"duration": 1.0,
+"texture": null
+}, {
+"duration": 1.0,
+"texture": null
 }],
 "loop": true,
 "name": &"move",
@@ -100,11 +106,10 @@ animations = [{
 script = ExtResource("1_ig48j")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=925184217]
-position = Vector2(66.5, 232.5)
+position = Vector2(26, 1)
 shape = SubResource("RectangleShape2D_ig48j")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1375456009]
-position = Vector2(27, 233)
 sprite_frames = SubResource("SpriteFrames_1vudk")
 animation = &"move"
 
