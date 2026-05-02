@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://cwvbrexc5kvas" path="res://scripts/moving_background.gd" id="1_hsi3f"]
 [ext_resource type="PackedScene" uid="uid://dtr1hv6bsqnd6" path="res://scenes/main_character.tscn" id="2_bofkp"]
 [ext_resource type="Texture2D" uid="uid://c6ias76j13u3s" path="res://assets/background.png" id="3_j27tm"]
-[ext_resource type="PackedScene" path="res://scenes/bee.tscn" id="5_j27tm"]
+[ext_resource type="PackedScene" uid="uid://dykx01d68tar8" path="res://scenes/bee.tscn" id="5_j27tm"]
 [ext_resource type="PackedScene" uid="uid://bela6341u3vuw" path="res://scenes/bear.tscn" id="6_1o7w5"]
 
 [node name="Play" type="Node2D" unique_id=1842588023]
@@ -27,15 +27,15 @@ texture = ExtResource("3_j27tm")
 
 [node name="MainCharacter" parent="." unique_id=1245988881 instance=ExtResource("2_bofkp")]
 process_mode = 1
-position = Vector2(74, 241)
+position = Vector2(114, 227)
 
 [node name="Bee" parent="." unique_id=1293143874 instance=ExtResource("5_j27tm")]
 process_mode = 1
-position = Vector2(867, 247)
+position = Vector2(863, 226)
 
 [node name="Bear" parent="." unique_id=566187409 instance=ExtResource("6_1o7w5")]
 process_mode = 1
-position = Vector2(1644, 244)
+position = Vector2(1528, 229)
 
 [node name="First_question" type="CanvasLayer" parent="." unique_id=595898812]
 process_mode = 3

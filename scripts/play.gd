@@ -20,10 +20,12 @@ func _ready():
 	
 func _on_body_entered(sender, body: Node2D) -> void:
 	if body == bee and sender == player:
+		player.get_node("AnimatedSprite2D").play("idle")
 		get_tree().paused = true
 		$First_question.visible = true
 		
 	if body == bear and sender == player:
+		player.get_node("AnimatedSprite2D").play("idle")
 		get_tree().paused = true
 		$Second_question.visible = true
 
@@ -39,7 +41,8 @@ func _on_yes_pressed(button) -> void:
 	if button.get_parent() == $Third_question:
 		choices.third = true
 		$Third_question.visible = false
-		
+	
+	player.get_node("AnimatedSprite2D").play("move")
 	get_tree().paused = false
 
 func _on_no_pressed(button) -> void:
@@ -55,4 +58,5 @@ func _on_no_pressed(button) -> void:
 		choices.third = false
 		$Third_question.visible = false
 		
+	player.get_node("AnimatedSprite2D").play("move")
 	get_tree().paused = false
