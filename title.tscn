@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://dsttwynktih2x"]
 
-[ext_resource type="Script" uid="uid://qg030q2q6po6" path="res://title.gd" id="1_y7k74"]
-[ext_resource type="Texture2D" uid="uid://dd56utcg20hmw" path="res://icon.svg" id="2_oyqm6"]
+[ext_resource type="Script" uid="uid://cq5rpm7q2ixaq" path="res://title.gd" id="1_y7k74"]
+[ext_resource type="Texture2D" uid="uid://daaw8wseaiako" path="res://icon.svg" id="2_oyqm6"]
+[ext_resource type="Texture2D" uid="uid://c4akj8wfeuo0a" path="res://assets/sound_icon.png" id="3_kpexm"]
+[ext_resource type="AudioStream" uid="uid://c5evf3smexwqk" path="res://assets/sound/Dokidoki-Boom-Level-Theme.wav" id="4_3xoar"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kpexm"]
 
@@ -134,7 +136,6 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Controls" type="CanvasLayer" parent="." unique_id=518997111]
-visible = false
 
 [node name="ColorRect" type="ColorRect" parent="Controls" unique_id=1493292664]
 offset_right = 644.0
@@ -168,8 +169,26 @@ text = "BACK"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="HSlider" type="HSlider" parent="Controls" unique_id=1343982347]
+offset_left = 181.0
+offset_top = 215.0
+offset_right = 485.0
+offset_bottom = 280.0
+max_value = 1.0
+step = 0.001
+
+[node name="Sprite2D" type="Sprite2D" parent="Controls" unique_id=555771170]
+position = Vector2(144, 246.99998)
+scale = Vector2(0.07226562, 0.074707024)
+texture = ExtResource("3_kpexm")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1709500980]
+stream = ExtResource("4_3xoar")
+autoplay = true
+
 [connection signal="pressed" from="Start_button" to="." method="_on_start_pressed"]
 [connection signal="pressed" from="Credits_button" to="." method="_on_credits_pressed"]
 [connection signal="pressed" from="Controls_button" to="." method="_on_controls_pressed"]
 [connection signal="pressed" from="Credits/Back" to="." method="_on_back_pressed"]
 [connection signal="pressed" from="Controls/Back" to="." method="_on_back_pressed"]
+[connection signal="value_changed" from="Controls/HSlider" to="." method="_on_h_slider_value_changed"]

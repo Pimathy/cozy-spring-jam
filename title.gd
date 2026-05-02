@@ -1,8 +1,12 @@
 extends Node2D
 
 func _ready():
+	$AudioStreamPlayer.play()
+	var bus = AudioServer.get_bus_index("Master")
+	var db = AudioServer.get_bus_volume_db(bus)
 	$Credits.visible = false
 	$Controls.visible = false
+	$Controls/HSlider.value = db_to_linear(db)
 
 func _on_start_pressed() -> void:
 	# calls function in game.gd script to start the game
@@ -19,3 +23,7 @@ func _on_controls_pressed() -> void:
 func _on_back_pressed() -> void:
 	$Credits.visible = false
 	$Controls.visible = false
+
+
+func _on_h_slider_value_changed(value: float) -> void:
+	AudioServer.set_bus_volume_db(AudioServer.get_bus_index("Master"), linear_to_db(value))
