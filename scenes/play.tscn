@@ -1,10 +1,11 @@
 [gd_scene format=3 uid="uid://d2o88hjerehqn"]
 
-[ext_resource type="Texture2D" uid="uid://b74be813qnm6v" path="res://assets/test_background.png" id="1_8r3iy"]
 [ext_resource type="Script" uid="uid://ddu4y6eapg3e2" path="res://scripts/play.gd" id="1_65v2a"]
 [ext_resource type="Script" uid="uid://cwvbrexc5kvas" path="res://scripts/moving_background.gd" id="1_hsi3f"]
 [ext_resource type="PackedScene" uid="uid://dtr1hv6bsqnd6" path="res://scenes/main_character.tscn" id="2_bofkp"]
-[ext_resource type="PackedScene" uid="uid://cp4sautdoge7j" path="res://scenes/first_decision_character.tscn" id="3_bq38n"]
+[ext_resource type="Texture2D" uid="uid://c6ias76j13u3s" path="res://assets/background.png" id="3_j27tm"]
+[ext_resource type="PackedScene" path="res://scenes/bee.tscn" id="5_j27tm"]
+[ext_resource type="PackedScene" uid="uid://bela6341u3vuw" path="res://scenes/bear.tscn" id="6_1o7w5"]
 
 [node name="Play" type="Node2D" unique_id=1842588023]
 process_mode = 3
@@ -16,20 +17,23 @@ process_mode = 1
 
 [node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1936359492]
 position = Vector2(0, 7)
+motion_mirroring = Vector2(3765, 0)
 script = ExtResource("1_hsi3f")
 
 [node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=303540810]
-position = Vector2(882.50006, 173)
-scale = Vector2(2.9416666, 1.0682492)
-texture = ExtResource("1_8r3iy")
+position = Vector2(1882.8333, 173)
+scale = Vector2(2.9419267, 1)
+texture = ExtResource("3_j27tm")
 
 [node name="MainCharacter" parent="." unique_id=1245988881 instance=ExtResource("2_bofkp")]
 process_mode = 1
-position = Vector2(61, 232)
+position = Vector2(74, 241)
 
-[node name="Bee" parent="." unique_id=1985334082 instance=ExtResource("3_bq38n")]
-process_mode = 1
-position = Vector2(1540, 224)
+[node name="Bee" parent="." unique_id=1293143874 instance=ExtResource("5_j27tm")]
+position = Vector2(867, 247)
+
+[node name="Bear" parent="." unique_id=566187409 instance=ExtResource("6_1o7w5")]
+position = Vector2(1644, 244)
 
 [node name="First_question" type="CanvasLayer" parent="." unique_id=595898812]
 process_mode = 3
@@ -63,6 +67,5 @@ offset_right = 404.0
 offset_bottom = 201.0
 text = "NO"
 
-[connection signal="body_entered" from="Bee" to="." method="_on_bee_body_entered"]
 [connection signal="pressed" from="First_question/Yes" to="." method="_on_yes_pressed"]
 [connection signal="pressed" from="First_question/No" to="." method="_on_no_pressed"]
