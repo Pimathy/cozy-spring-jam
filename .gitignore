@@ -22,3 +22,5 @@ index.*
 cozy_spring_jam.*
 *.uid
 *.tmp
+
+!assets/musics/*.import
