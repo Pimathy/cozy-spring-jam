@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bela6341u3vuw"]
+
+[ext_resource type="Script" uid="uid://df5h3ucu5gl6j" path="res://scripts/characters_path.gd" id="1_ax6ka"]
+[ext_resource type="Texture2D" uid="uid://b3sbd5k7n5r1v" path="res://assets/bear_npc.png" id="2_aquv5"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_aixi6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_aquv5")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ax6ka"]
+size = Vector2(157, 95)
+
+[node name="Bear" type="Area2D" unique_id=1293143874]
+script = ExtResource("1_ax6ka")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=961529729]
+position = Vector2(-9.536743e-07, 0)
+scale = Vector2(0.796875, 0.7265625)
+sprite_frames = SubResource("SpriteFrames_aixi6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1666733946]
+position = Vector2(-33.5, 1.5)
+shape = SubResource("RectangleShape2D_ax6ka")
