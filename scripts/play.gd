@@ -6,6 +6,12 @@ extends Node2D
 @onready var festival_goers = $Festival_goers
 @onready var third = null
 
+@onready 
+var no_text_size =  $First_question/No/Label.get_theme_font_size("font_size")
+
+@onready
+var yes_text_size =  $First_question/Yes/Label.get_theme_font_size("font_size")
+
 var choices = {'first':false, 'second':false, 'third':false}
 var show_ending = false
 
@@ -126,7 +132,23 @@ func _process(delta: float) -> void:
 					$Endings/End5.visible = true
 
 func _on_yes_mouse_entered() -> void:
+	$First_question/Yes/Label.add_theme_font_size_override("font_size", yes_text_size+1)
+	$Second_question/Yes/Label.add_theme_font_size_override("font_size", yes_text_size+1)
+	$Third_question/Yes/Label.add_theme_font_size_override("font_size", yes_text_size+1)
 	$MouseButton.play()
 
 func _on_no_mouse_entered() -> void:
+	$First_question/No/Label.add_theme_font_size_override("font_size", no_text_size+1)
+	$Second_question/No/Label.add_theme_font_size_override("font_size", no_text_size+1)
+	$Third_question/No/Label.add_theme_font_size_override("font_size", no_text_size+1)
 	$MouseButton.play()
+
+func _on_yes_mouse_exited() -> void:
+	$First_question/Yes/Label.add_theme_font_size_override("font_size", yes_text_size)
+	$Second_question/Yes/Label.add_theme_font_size_override("font_size", yes_text_size)
+	$Third_question/Yes/Label.add_theme_font_size_override("font_size", yes_text_size)
+
+func _on_no_mouse_exited() -> void:
+	$First_question/No/Label.add_theme_font_size_override("font_size", no_text_size)
+	$Second_question/No/Label.add_theme_font_size_override("font_size", no_text_size)
+	$Third_question/No/Label.add_theme_font_size_override("font_size", no_text_size)

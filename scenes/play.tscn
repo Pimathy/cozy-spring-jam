@@ -492,8 +492,14 @@ stream = ExtResource("18_grj6y")
 stream = ExtResource("19_lalcm")
 
 [connection signal="mouse_entered" from="First_question/Yes" to="." method="_on_yes_mouse_entered"]
+[connection signal="mouse_exited" from="First_question/Yes" to="." method="_on_yes_mouse_exited"]
 [connection signal="mouse_entered" from="First_question/No" to="." method="_on_no_mouse_entered"]
+[connection signal="mouse_exited" from="First_question/No" to="." method="_on_no_mouse_exited"]
 [connection signal="mouse_entered" from="Second_question/Yes" to="." method="_on_yes_mouse_entered"]
+[connection signal="mouse_exited" from="Second_question/Yes" to="." method="_on_yes_mouse_exited"]
 [connection signal="mouse_entered" from="Second_question/No" to="." method="_on_no_mouse_entered"]
+[connection signal="mouse_exited" from="Second_question/No" to="." method="_on_no_mouse_exited"]
 [connection signal="mouse_entered" from="Third_question/Yes" to="." method="_on_yes_mouse_entered"]
+[connection signal="mouse_exited" from="Third_question/Yes" to="." method="_on_yes_mouse_exited"]
 [connection signal="mouse_entered" from="Third_question/No" to="." method="_on_no_mouse_entered"]
+[connection signal="mouse_exited" from="Third_question/No" to="." method="_on_no_mouse_exited"]
