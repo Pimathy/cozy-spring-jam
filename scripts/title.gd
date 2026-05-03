@@ -19,11 +19,16 @@ func _on_credits_pressed() -> void:
 func _on_controls_pressed() -> void:
 	# shows the "Controls" rectangle
 	$Controls.visible = true
+	$Credits_button.visible = false
+	$Start_button.visible = false
+	$Controls_button.visible = false
 
 func _on_back_pressed() -> void:
 	$Credits.visible = false
 	$Controls.visible = false
-
+	$Credits_button.visible = true
+	$Start_button.visible = true
+	$Controls_button.visible = true
 
 func _on_h_slider_value_changed(value: float) -> void:
 	AudioServer.set_bus_volume_db(AudioServer.get_bus_index("Master"), linear_to_db(value))
