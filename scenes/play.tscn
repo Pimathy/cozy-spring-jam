@@ -18,6 +18,7 @@
 [ext_resource type="Texture2D" uid="uid://chhypppgnylck" path="res://assets/end_5.png" id="15_grj6y"]
 [ext_resource type="Texture2D" uid="uid://c1p88l1syda5h" path="res://assets/end_6.png" id="16_lalcm"]
 [ext_resource type="AudioStream" uid="uid://kxmang1trm1" path="res://assets/sound/simple_select_sound_after_click.wav" id="18_grj6y"]
+[ext_resource type="Texture2D" uid="uid://bw82km4op15kj" path="res://assets/retry.png" id="18_lalcm"]
 [ext_resource type="AudioStream" uid="uid://dfuhobtwg3wux" path="res://assets/sound/simple_select_movement_sound_hover.wav" id="19_lalcm"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_efqae"]
@@ -340,8 +341,10 @@ vertical_alignment = 1
 [node name="Endings" type="CanvasLayer" parent="." unique_id=1819591905]
 
 [node name="End1" type="Sprite2D" parent="Endings" unique_id=620423626]
+visible = false
 position = Vector2(320, 180)
 texture = ExtResource("11_cd23g")
+metadata/_edit_lock_ = true
 
 [node name="Label" type="Label" parent="Endings/End1" unique_id=1034968630]
 offset_left = -246.0
@@ -361,6 +364,7 @@ vertical_alignment = 1
 visible = false
 position = Vector2(320, 180)
 texture = ExtResource("11_i0842")
+metadata/_edit_lock_ = true
 
 [node name="Label" type="Label" parent="Endings/End2" unique_id=2089604669]
 offset_left = -246.0
@@ -380,6 +384,7 @@ vertical_alignment = 1
 visible = false
 position = Vector2(320, 180)
 texture = ExtResource("13_yqana")
+metadata/_edit_lock_ = true
 
 [node name="Label" type="Label" parent="Endings/End3" unique_id=866918246]
 offset_left = -245.0
@@ -400,6 +405,7 @@ vertical_alignment = 1
 visible = false
 position = Vector2(320, 180)
 texture = ExtResource("12_r6ama")
+metadata/_edit_lock_ = true
 
 [node name="Label" type="Label" parent="Endings/End4" unique_id=1701063544]
 offset_left = -264.0
@@ -420,6 +426,7 @@ vertical_alignment = 1
 visible = false
 position = Vector2(320, 180)
 texture = ExtResource("15_grj6y")
+metadata/_edit_lock_ = true
 
 [node name="Label" type="Label" parent="Endings/End5" unique_id=676196698]
 offset_left = -315.0
@@ -440,6 +447,7 @@ vertical_alignment = 1
 visible = false
 position = Vector2(320, 180)
 texture = ExtResource("16_lalcm")
+metadata/_edit_lock_ = true
 
 [node name="Label" type="Label" parent="Endings/End6" unique_id=1487008908]
 offset_left = -317.0
@@ -460,6 +468,7 @@ vertical_alignment = 1
 visible = false
 position = Vector2(320, 180)
 texture = ExtResource("8_nak7m")
+metadata/_edit_lock_ = true
 
 [node name="Label" type="Label" parent="Endings/End7" unique_id=101544620]
 offset_left = -315.0
@@ -476,6 +485,7 @@ vertical_alignment = 1
 [node name="End8" type="Sprite2D" parent="Endings" unique_id=1401542561]
 visible = false
 position = Vector2(320, 180)
+metadata/_edit_lock_ = true
 
 [node name="Label" type="Label" parent="Endings/End8" unique_id=661420020]
 offset_left = -315.0
@@ -490,6 +500,34 @@ the Bear Magician turns
 the festival-goers into the game developers!"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Retry" type="Button" parent="Endings" unique_id=186728373]
+offset_left = 7.0
+offset_top = 4.0
+offset_right = 111.0
+offset_bottom = 33.0
+flat = true
+metadata/_edit_lock_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Endings/Retry" unique_id=347958490]
+position = Vector2(52, 14.5)
+scale = Vector2(0.99047625, 0.99999994)
+texture = ExtResource("18_lalcm")
+metadata/_edit_lock_ = true
+
+[node name="Label" type="Label" parent="Endings/Retry" unique_id=423533043]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 7.0
+offset_right = 78.0
+offset_bottom = 22.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("9_efqae")
+theme_override_font_sizes/font_size = 13
+text = "Retry"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_lock_ = true
 
 [node name="ClickButton" type="AudioStreamPlayer2D" parent="." unique_id=336021399]
 stream = ExtResource("18_grj6y")
@@ -509,3 +547,6 @@ stream = ExtResource("19_lalcm")
 [connection signal="mouse_exited" from="Third_question/Yes" to="." method="_on_yes_mouse_exited"]
 [connection signal="mouse_entered" from="Third_question/No" to="." method="_on_no_mouse_entered"]
 [connection signal="mouse_exited" from="Third_question/No" to="." method="_on_no_mouse_exited"]
+[connection signal="mouse_entered" from="Endings/Retry" to="." method="_on_retry_mouse_entered"]
+[connection signal="mouse_exited" from="Endings/Retry" to="." method="_on_retry_mouse_exited"]
+[connection signal="pressed" from="Endings/Retry" to="." method="_on_retry_pressed"]

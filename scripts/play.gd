@@ -12,6 +12,9 @@ var no_text_size =  $First_question/No/Label.get_theme_font_size("font_size")
 @onready
 var yes_text_size =  $First_question/Yes/Label.get_theme_font_size("font_size")
 
+@onready
+var retry_text_size =  $Endings/Retry/Label.get_theme_font_size("font_size")
+
 var choices = {'first':false, 'second':false, 'third':false}
 var show_ending = false
 
@@ -97,6 +100,7 @@ func _on_no_pressed(button) -> void:
 
 func _process(delta: float) -> void:
 	if show_ending:
+		$Endings/Retry.visible = true
 		get_tree().paused = true
 		$Endings.visible=true
 		
@@ -155,3 +159,16 @@ func _on_no_mouse_exited() -> void:
 	$First_question/No/Label.add_theme_font_size_override("font_size", no_text_size)
 	$Second_question/No/Label.add_theme_font_size_override("font_size", no_text_size)
 	$Third_question/No/Label.add_theme_font_size_override("font_size", no_text_size)
+
+
+func _on_retry_pressed() -> void:
+	$ClickButton.play()
+	get_tree().paused = false
+	get_parent()._show_menu()
+
+func _on_retry_mouse_entered() -> void:
+	$Endings/Retry/Label.add_theme_font_size_override("font_size", retry_text_size+1)
+	$MouseButton.play()
+
+func _on_retry_mouse_exited() -> void:
+	$Endings/Retry/Label.add_theme_font_size_override("font_size", retry_text_size)

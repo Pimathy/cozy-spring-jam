@@ -18,3 +18,8 @@ func _start_game_pressed():
 
 func _on_audio_stream_player_finished() -> void:
 	$AudioStreamPlayer.play()
+
+func _show_menu():
+	remove_child(play)
+	title = TITLE_SCREEN.instantiate()
+	add_child(title)
