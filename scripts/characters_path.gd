@@ -4,7 +4,7 @@ var CHARACTER_SPEED = -50
 
 func _ready() -> void:
 	_on_animated_sprite_2d_animation_looped()
-	if self==get_parent().get_node("Bear"):
+	if self==get_parent().get_node("Bear") or self==get_parent().get_node("Festival_goers"):
 		CHARACTER_SPEED=-40
 	_process(true)
 

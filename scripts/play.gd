@@ -3,6 +3,7 @@ extends Node2D
 @onready var player = $MainCharacter
 @onready var bee = $Bee
 @onready var bear = $Bear
+@onready var festival_goers = $Festival_goers
 @onready var third = null
 
 var choices = {'first':false, 'second':false, 'third':false}
@@ -18,6 +19,7 @@ func _ready():
 	
 	$Bee.body_entered.connect(_on_body_entered.bind(bee))
 	$Bear.body_entered.connect(_on_body_entered.bind(bear))
+	$Festival_goers.body_entered.connect(_on_body_entered.bind(festival_goers))
 	
 	$First_question.visible=false
 	$Second_question.visible=false
@@ -39,6 +41,11 @@ func _on_body_entered(sender, body: Node2D) -> void:
 		player.get_node("AnimatedSprite2D").play("idle")
 		get_tree().paused = true
 		$Second_question.visible = true
+		
+	if body == festival_goers and sender == player:
+		player.get_node("AnimatedSprite2D").play("idle")
+		get_tree().paused = true
+		$Third_question.visible = true
 
 func _on_yes_pressed(button) -> void:
 	if button.get_parent() == $First_question:
@@ -48,7 +55,6 @@ func _on_yes_pressed(button) -> void:
 	if button.get_parent() == $Second_question:
 		choices.second = true
 		$Second_question.visible = false
-		show_ending = true
 		
 	if button.get_parent() == $Third_question:
 		choices.third = true
@@ -63,10 +69,10 @@ func _on_no_pressed(button) -> void:
 	if button.get_parent() == $First_question:
 		choices.first = false
 		$First_question.visible = false
+		
 	if button.get_parent() == $Second_question:
 		choices.second = false
 		$Second_question.visible = false
-		show_ending = true
 		
 	if button.get_parent() == $Third_question:
 		choices.third = false

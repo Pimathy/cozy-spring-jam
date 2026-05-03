@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://dykx01d68tar8" path="res://scenes/bee.tscn" id="5_j27tm"]
 [ext_resource type="PackedScene" uid="uid://bela6341u3vuw" path="res://scenes/bear.tscn" id="6_1o7w5"]
 [ext_resource type="Texture2D" uid="uid://ivu2my2ft34m" path="res://assets/end_2.png" id="7_1o7w5"]
+[ext_resource type="PackedScene" uid="uid://bxcqvc5au1mp1" path="res://scenes/festival_goers.tscn" id="7_efqae"]
 [ext_resource type="Texture2D" uid="uid://icn52dbu7t2v" path="res://assets/end_7.png" id="8_nak7m"]
 
 [node name="Play" type="Node2D" unique_id=1842588023]
@@ -38,6 +39,10 @@ position = Vector2(674, 169)
 [node name="Bear" parent="." unique_id=566187409 instance=ExtResource("6_1o7w5")]
 process_mode = 1
 position = Vector2(1309, 229)
+
+[node name="Festival_goers" parent="." unique_id=631476009 instance=ExtResource("7_efqae")]
+process_mode = 1
+position = Vector2(2120, 148)
 
 [node name="First_question" type="CanvasLayer" parent="." unique_id=595898812]
 process_mode = 3
@@ -136,6 +141,7 @@ offset_bottom = 201.0
 text = "NO"
 
 [node name="Endings" type="CanvasLayer" parent="." unique_id=904719289]
+visible = false
 
 [node name="End1" type="Sprite2D" parent="Endings" unique_id=563139065]
 position = Vector2(320, 180)
