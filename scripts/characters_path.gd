@@ -1,11 +1,11 @@
 extends Area2D
 
-var CHARACTER_SPEED = -50
+var CHARACTER_SPEED = -80
 
 func _ready() -> void:
 	_on_animated_sprite_2d_animation_looped()
-	if self==get_parent().get_node("Bear"):
-		CHARACTER_SPEED=-40
+	if self==get_parent().get_node("Bee"):
+		CHARACTER_SPEED=-90
 	_process(true)
 
 func _process(delta: float) -> void:

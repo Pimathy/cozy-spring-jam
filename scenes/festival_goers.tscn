@@ -15,7 +15,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ax6ka"]
-size = Vector2(369, 184)
+size = Vector2(321, 184)
 
 [node name="Festival_goers" type="Area2D" unique_id=1293143874]
 script = ExtResource("1_ax6ka")
@@ -27,5 +27,5 @@ sprite_frames = SubResource("SpriteFrames_aixi6")
 animation = &"idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1666733946]
-position = Vector2(-72.5, 46)
+position = Vector2(-48.5, 46)
 shape = SubResource("RectangleShape2D_ax6ka")

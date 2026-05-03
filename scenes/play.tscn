@@ -91,7 +91,7 @@ position = Vector2(1278, 226)
 
 [node name="Festival_goers" parent="." unique_id=1660146440 instance=ExtResource("7_efqae")]
 process_mode = 1
-position = Vector2(2176, 169)
+position = Vector2(1991, 169)
 
 [node name="First_question" type="CanvasLayer" parent="." unique_id=595898812]
 process_mode = 3
