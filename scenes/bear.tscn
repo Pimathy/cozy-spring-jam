@@ -2,6 +2,23 @@
 
 [ext_resource type="Script" uid="uid://df5h3ucu5gl6j" path="res://scripts/characters_path.gd" id="1_ax6ka"]
 [ext_resource type="Texture2D" uid="uid://b3sbd5k7n5r1v" path="res://assets/bear_npc.png" id="2_aquv5"]
+[ext_resource type="Texture2D" uid="uid://dlyh1lumq62ir" path="res://assets/bear_npc_walk.png" id="3_v0uag"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a5djg"]
+atlas = ExtResource("3_v0uag")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h7gg4"]
+atlas = ExtResource("3_v0uag")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r4uyl"]
+atlas = ExtResource("3_v0uag")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0f2y1"]
+atlas = ExtResource("3_v0uag")
+region = Rect2(384, 0, 128, 128)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_aixi6"]
 animations = [{
@@ -11,6 +28,23 @@ animations = [{
 }],
 "loop": true,
 "name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a5djg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h7gg4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r4uyl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0f2y1")
+}],
+"loop": true,
+"name": &"walk",
 "speed": 5.0
 }]
 
@@ -23,6 +57,9 @@ script = ExtResource("1_ax6ka")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=961529729]
 position = Vector2(-9.536743e-07, 0)
 sprite_frames = SubResource("SpriteFrames_aixi6")
+animation = &"walk"
+frame = 2
+frame_progress = 0.690413
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1666733946]
 position = Vector2(-29, 2.5)
