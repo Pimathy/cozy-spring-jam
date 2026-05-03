@@ -6,6 +6,53 @@
 [ext_resource type="Texture2D" uid="uid://c6ias76j13u3s" path="res://assets/background.png" id="3_j27tm"]
 [ext_resource type="PackedScene" uid="uid://c3ollojl1qllq" path="res://scenes/bee.tscn" id="5_j27tm"]
 [ext_resource type="PackedScene" path="res://scenes/bear.tscn" id="6_1o7w5"]
+[ext_resource type="Texture2D" uid="uid://ra6b0xn2n1uu" path="res://assets/Speech_bubble.png" id="7_1o7w5"]
+[ext_resource type="Texture2D" uid="uid://c65v5fvicdg5u" path="res://assets/button.png" id="7_nak7m"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_efqae"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rn3jn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_r6ama"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nak7m"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_e1qq8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_i0842"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nak7m"]
+texture = ExtResource("7_1o7w5")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lalcm"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_b366c"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1hu6x"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_a5y4h"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2u5oy"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gjr4j"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_efqae"]
+texture = ExtResource("7_1o7w5")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6fc6i"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hogub"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ogtmt"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cd23g"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yqana"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_grj6y"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_e1qq8"]
+texture = ExtResource("7_1o7w5")
 
 [node name="Play" type="Node2D" unique_id=1842588023]
 process_mode = 3
@@ -46,28 +93,69 @@ offset_right = 644.0
 offset_bottom = 365.0
 color = Color(0, 0, 0, 0.14117648)
 
-[node name="Label" type="Label" parent="First_question" unique_id=1241812385]
-offset_left = 188.0
-offset_top = 22.0
-offset_right = 436.0
-offset_bottom = 80.0
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 42
-text = "QUESTION 1"
-
 [node name="Yes" type="Button" parent="First_question" unique_id=557475044]
-offset_left = 196.0
-offset_top = 102.0
-offset_right = 404.0
-offset_bottom = 141.0
+offset_left = 168.0
+offset_top = 104.0
+offset_right = 468.0
+offset_bottom = 143.0
+theme_override_colors/font_color = Color(0.9917993, 0.8157759, 0.8128743, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxEmpty_efqae")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_rn3jn")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_r6ama")
+icon = ExtResource("7_nak7m")
+icon_alignment = 1
+
+[node name="Label" type="Label" parent="First_question/Yes" unique_id=1644471557]
+layout_mode = 0
+offset_left = 131.0
+offset_top = 4.0
+offset_right = 165.0
+offset_bottom = 32.0
+theme_override_colors/font_color = Color(0.9694597, 0.7225401, 0.7307285, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.4862745)
+theme_override_font_sizes/font_size = 20
 text = "YES"
 
 [node name="No" type="Button" parent="First_question" unique_id=921290856]
-offset_left = 196.0
-offset_top = 162.0
-offset_right = 404.0
-offset_bottom = 201.0
+offset_left = 168.0
+offset_top = 156.0
+offset_right = 476.0
+offset_bottom = 196.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_nak7m")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_e1qq8")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_i0842")
+icon = ExtResource("7_nak7m")
+
+[node name="Label" type="Label" parent="First_question/No" unique_id=1808967153]
+layout_mode = 0
+offset_left = 133.0
+offset_top = 5.0
+offset_right = 167.0
+offset_bottom = 33.0
+theme_override_colors/font_color = Color(0.9694597, 0.7225401, 0.7307285, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.4862745)
+theme_override_font_sizes/font_size = 20
 text = "NO"
+
+[node name="Panel" type="Panel" parent="First_question" unique_id=1678328138]
+offset_left = 157.0
+offset_top = 8.0
+offset_right = 478.0
+offset_bottom = 82.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_nak7m")
+
+[node name="Label" type="Label" parent="First_question/Panel" unique_id=1241812385]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 2.0
+offset_right = 311.0
+offset_bottom = 71.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 42
+text = "QUESTION 1"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Second_question" type="CanvasLayer" parent="." unique_id=2033075055]
 process_mode = 3
@@ -78,57 +166,134 @@ offset_right = 644.0
 offset_bottom = 365.0
 color = Color(0, 0, 0, 0.14117648)
 
-[node name="Label" type="Label" parent="Second_question" unique_id=1118707123]
-offset_left = 188.0
-offset_top = 22.0
-offset_right = 436.0
-offset_bottom = 80.0
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 42
-text = "QUESTION 2"
-
 [node name="Yes" type="Button" parent="Second_question" unique_id=948361236]
-offset_left = 196.0
-offset_top = 102.0
-offset_right = 404.0
-offset_bottom = 141.0
+offset_left = 169.0
+offset_top = 104.0
+offset_right = 469.0
+offset_bottom = 143.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_lalcm")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_b366c")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_1hu6x")
+icon = ExtResource("7_nak7m")
+
+[node name="Label" type="Label" parent="Second_question/Yes" unique_id=219383392]
+layout_mode = 0
+offset_left = 132.0
+offset_top = 4.0
+offset_right = 166.0
+offset_bottom = 32.0
+theme_override_colors/font_color = Color(0.9694597, 0.7225401, 0.7307285, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.4862745)
+theme_override_font_sizes/font_size = 20
 text = "YES"
 
 [node name="No" type="Button" parent="Second_question" unique_id=1727505621]
-offset_left = 196.0
-offset_top = 162.0
-offset_right = 404.0
-offset_bottom = 201.0
+offset_left = 169.0
+offset_top = 157.0
+offset_right = 469.0
+offset_bottom = 196.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_a5y4h")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_2u5oy")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_gjr4j")
+icon = ExtResource("7_nak7m")
+
+[node name="Label" type="Label" parent="Second_question/No" unique_id=732499820]
+layout_mode = 0
+offset_left = 133.0
+offset_top = 4.0
+offset_right = 167.0
+offset_bottom = 32.0
+theme_override_colors/font_color = Color(0.9694597, 0.7225401, 0.7307285, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.4862745)
+theme_override_font_sizes/font_size = 20
 text = "NO"
+
+[node name="Panel" type="Panel" parent="Second_question" unique_id=766641963]
+offset_left = 158.0
+offset_top = 8.0
+offset_right = 481.0
+offset_bottom = 82.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_efqae")
+
+[node name="Label" type="Label" parent="Second_question/Panel" unique_id=1118707123]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 3.0
+offset_right = 312.0
+offset_bottom = 70.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 42
+text = "QUESTION 2"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Third_question" type="CanvasLayer" parent="." unique_id=1083726567]
 process_mode = 3
 visible = false
 
 [node name="ColorRect" type="ColorRect" parent="Third_question" unique_id=345999511]
-offset_right = 644.0
+offset_left = 1.0
+offset_right = 645.0
 offset_bottom = 365.0
 color = Color(0, 0, 0, 0.14117648)
 
-[node name="Label" type="Label" parent="Third_question" unique_id=220243029]
-offset_left = 188.0
-offset_top = 22.0
-offset_right = 436.0
-offset_bottom = 80.0
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 42
-text = "QUESTION 3"
-
 [node name="Yes" type="Button" parent="Third_question" unique_id=927033682]
-offset_left = 196.0
-offset_top = 102.0
-offset_right = 404.0
-offset_bottom = 141.0
+offset_left = 168.0
+offset_top = 103.0
+offset_right = 476.0
+offset_bottom = 143.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_6fc6i")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_hogub")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_ogtmt")
+icon = ExtResource("7_nak7m")
+
+[node name="Label" type="Label" parent="Third_question/Yes" unique_id=776170652]
+layout_mode = 0
+offset_left = 131.0
+offset_top = 5.0
+offset_right = 165.0
+offset_bottom = 33.0
+theme_override_colors/font_color = Color(0.9694597, 0.7225401, 0.7307285, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.4862745)
+theme_override_font_sizes/font_size = 20
 text = "YES"
 
 [node name="No" type="Button" parent="Third_question" unique_id=1970425880]
-offset_left = 196.0
-offset_top = 162.0
-offset_right = 404.0
-offset_bottom = 201.0
+offset_left = 168.0
+offset_top = 157.0
+offset_right = 468.0
+offset_bottom = 196.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_cd23g")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_yqana")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_grj6y")
+icon = ExtResource("7_nak7m")
+
+[node name="Label" type="Label" parent="Third_question/No" unique_id=142770658]
+layout_mode = 0
+offset_left = 133.0
+offset_top = 4.0
+offset_right = 167.0
+offset_bottom = 32.0
+theme_override_colors/font_color = Color(0.9694597, 0.7225401, 0.7307285, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.4862745)
+theme_override_font_sizes/font_size = 20
 text = "NO"
+
+[node name="Panel" type="Panel" parent="Third_question" unique_id=1098153683]
+offset_left = 157.0
+offset_top = 8.0
+offset_right = 477.0
+offset_bottom = 82.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_e1qq8")
+
+[node name="Label" type="Label" parent="Third_question/Panel" unique_id=220243029]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 2.0
+offset_right = 310.0
+offset_bottom = 72.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 42
+text = "QUESTION 3"
+horizontal_alignment = 1
+vertical_alignment = 1

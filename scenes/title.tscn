@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://dsttwynktih2x"]
 
 [ext_resource type="Script" uid="uid://cq5rpm7q2ixaq" path="res://scripts/title.gd" id="1_pyl7j"]
+[ext_resource type="Texture2D" uid="uid://jru80lhtnxwf" path="res://assets/title_screen_menu_screen.png" id="2_4rr2b"]
 [ext_resource type="Texture2D" uid="uid://daaw8wseaiako" path="res://icon.svg" id="2_b3w7a"]
 [ext_resource type="Texture2D" uid="uid://c4akj8wfeuo0a" path="res://assets/sound_icon.png" id="3_4rr2b"]
+[ext_resource type="Texture2D" uid="uid://blxof3f2mt3ie" path="res://assets/credits.png" id="3_b3w7a"]
 [ext_resource type="AudioStream" uid="uid://c5evf3smexwqk" path="res://assets/sound/Dokidoki-Boom-Level-Theme.wav" id="4_yql1r"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kpexm"]
@@ -11,9 +13,9 @@
 script = ExtResource("1_pyl7j")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=875570418]
-position = Vector2(319.99997, 180)
-scale = Vector2(4.9999995, 2.8124998)
-texture = ExtResource("2_b3w7a")
+position = Vector2(323.5, 180.50002)
+scale = Vector2(1.0109375, 0.99166673)
+texture = ExtResource("2_4rr2b")
 metadata/_edit_lock_ = true
 
 [node name="Start_button" type="Button" parent="." unique_id=720921117]
@@ -103,11 +105,6 @@ text = "Controls"
 [node name="Credits" type="CanvasLayer" parent="." unique_id=1066271032]
 visible = false
 
-[node name="ColorRect" type="ColorRect" parent="Credits" unique_id=92601299]
-offset_right = 644.0
-offset_bottom = 365.0
-color = Color(0, 0, 0, 1)
-
 [node name="Label" type="Label" parent="Credits" unique_id=1207680616]
 offset_top = 113.0
 offset_right = 643.0
@@ -117,6 +114,7 @@ theme_override_font_sizes/font_size = 72
 text = "PUT CREDITS HERE"
 
 [node name="Back" type="Button" parent="Credits" unique_id=1334270436]
+z_index = 1
 offset_right = 8.0
 offset_bottom = 8.0
 icon = ExtResource("2_b3w7a")
@@ -135,13 +133,13 @@ text = "BACK"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="Sprite2D" type="Sprite2D" parent="Credits" unique_id=879909689]
+position = Vector2(322.00003, 182.5)
+scale = Vector2(1.00625, 1.013889)
+texture = ExtResource("3_b3w7a")
+
 [node name="Controls" type="CanvasLayer" parent="." unique_id=518997111]
 visible = false
-
-[node name="ColorRect" type="ColorRect" parent="Controls" unique_id=1493292664]
-offset_right = 644.0
-offset_bottom = 365.0
-color = Color(0, 0, 0, 1)
 
 [node name="Label" type="Label" parent="Controls" unique_id=1505619734]
 offset_top = 113.0
