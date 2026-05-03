@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://dsttwynktih2x"]
 
-[ext_resource type="Script" uid="uid://cq5rpm7q2ixaq" path="res://scripts/title.gd" id="1_pyl7j"]
-[ext_resource type="Texture2D" uid="uid://jru80lhtnxwf" path="res://assets/title_screen_menu_screen.png" id="2_4rr2b"]
-[ext_resource type="Texture2D" uid="uid://daaw8wseaiako" path="res://icon.svg" id="2_b3w7a"]
+[ext_resource type="Script" uid="uid://cb2pswflx0pw4" path="res://scripts/title.gd" id="1_pyl7j"]
+[ext_resource type="Texture2D" uid="uid://cwyxvija7rxto" path="res://assets/title_screen_menu_screen.png" id="2_4rr2b"]
+[ext_resource type="Texture2D" uid="uid://dd56utcg20hmw" path="res://icon.svg" id="2_b3w7a"]
 [ext_resource type="Texture2D" uid="uid://c4akj8wfeuo0a" path="res://assets/sound_icon.png" id="3_4rr2b"]
-[ext_resource type="Texture2D" uid="uid://blxof3f2mt3ie" path="res://assets/credits.png" id="3_b3w7a"]
+[ext_resource type="Texture2D" uid="uid://byw73q3vockse" path="res://assets/credits.png" id="3_b3w7a"]
 [ext_resource type="AudioStream" uid="uid://c5evf3smexwqk" path="res://assets/sound/Dokidoki-Boom-Level-Theme.wav" id="4_yql1r"]
-[ext_resource type="FontFile" uid="uid://d1o7dm7o2nfa4" path="res://assets/font/PressStart2P-Regular.ttf" id="6_yql1r"]
+[ext_resource type="FontFile" uid="uid://bfkmcabj8qs40" path="res://assets/font/PressStart2P-Regular.ttf" id="6_yql1r"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kpexm"]
 

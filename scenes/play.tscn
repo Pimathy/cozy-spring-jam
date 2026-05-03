@@ -1,14 +1,18 @@
 [gd_scene format=3 uid="uid://d2o88hjerehqn"]
 
-[ext_resource type="Script" uid="uid://blct82nxtirk3" path="res://scripts/play.gd" id="1_65v2a"]
-[ext_resource type="Script" uid="uid://t78877l8ggk2" path="res://scripts/moving_background.gd" id="1_hsi3f"]
+[ext_resource type="Script" uid="uid://ddu4y6eapg3e2" path="res://scripts/play.gd" id="1_65v2a"]
+[ext_resource type="Script" uid="uid://cwvbrexc5kvas" path="res://scripts/moving_background.gd" id="1_hsi3f"]
 [ext_resource type="PackedScene" uid="uid://dtr1hv6bsqnd6" path="res://scenes/main_character.tscn" id="2_bofkp"]
 [ext_resource type="Texture2D" uid="uid://c6ias76j13u3s" path="res://assets/background.png" id="3_j27tm"]
-[ext_resource type="PackedScene" uid="uid://c3ollojl1qllq" path="res://scenes/bee.tscn" id="5_j27tm"]
-[ext_resource type="PackedScene" path="res://scenes/bear.tscn" id="6_1o7w5"]
+[ext_resource type="PackedScene" uid="uid://dykx01d68tar8" path="res://scenes/bee.tscn" id="5_j27tm"]
+[ext_resource type="PackedScene" uid="uid://bela6341u3vuw" path="res://scenes/bear.tscn" id="6_1o7w5"]
 [ext_resource type="Texture2D" uid="uid://ra6b0xn2n1uu" path="res://assets/Speech_bubble.png" id="7_1o7w5"]
-[ext_resource type="Texture2D" uid="uid://c65v5fvicdg5u" path="res://assets/button.png" id="7_nak7m"]
-[ext_resource type="FontFile" uid="uid://d1o7dm7o2nfa4" path="res://assets/font/PressStart2P-Regular.ttf" id="9_efqae"]
+[ext_resource type="PackedScene" uid="uid://b05u207sdd353" path="res://scenes/festival_goers.tscn" id="7_efqae"]
+[ext_resource type="Texture2D" uid="uid://c00hvatk0ecgg" path="res://assets/button.png" id="7_nak7m"]
+[ext_resource type="Texture2D" uid="uid://barl8v8h7yc38" path="res://assets/end_7.png" id="8_nak7m"]
+[ext_resource type="FontFile" uid="uid://bfkmcabj8qs40" path="res://assets/font/PressStart2P-Regular.ttf" id="9_efqae"]
+[ext_resource type="Texture2D" uid="uid://ci5yrl4twicg5" path="res://assets/end_2.png" id="11_i0842"]
+[ext_resource type="Texture2D" uid="uid://jylugwwn446w" path="res://assets/end_4.png" id="12_r6ama"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_efqae"]
 
@@ -83,10 +87,15 @@ position = Vector2(674, 169)
 
 [node name="Bear" parent="." unique_id=566187409 instance=ExtResource("6_1o7w5")]
 process_mode = 1
-position = Vector2(1528, 229)
+position = Vector2(1278, 226)
+
+[node name="Festival_goers" parent="." unique_id=1660146440 instance=ExtResource("7_efqae")]
+process_mode = 1
+position = Vector2(1991, 169)
 
 [node name="First_question" type="CanvasLayer" parent="." unique_id=595898812]
 process_mode = 3
+visible = false
 
 [node name="ColorRect" type="ColorRect" parent="First_question" unique_id=770250548]
 offset_right = 644.0
@@ -321,3 +330,32 @@ text = "You come across festival-goers,
 do you feel like joining them?"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Endings" type="CanvasLayer" parent="." unique_id=1819591905]
+
+[node name="End1" type="Sprite2D" parent="Endings" unique_id=620423626]
+position = Vector2(320, 180)
+
+[node name="End2" type="Sprite2D" parent="Endings" unique_id=1529777519]
+position = Vector2(320, 180)
+texture = ExtResource("11_i0842")
+
+[node name="End3" type="Sprite2D" parent="Endings" unique_id=443620718]
+position = Vector2(320, 180)
+
+[node name="End4" type="Sprite2D" parent="Endings" unique_id=1726566505]
+position = Vector2(320, 180)
+texture = ExtResource("12_r6ama")
+
+[node name="End5" type="Sprite2D" parent="Endings" unique_id=1782210257]
+position = Vector2(320, 180)
+
+[node name="End6" type="Sprite2D" parent="Endings" unique_id=1392010262]
+position = Vector2(320, 180)
+
+[node name="End7" type="Sprite2D" parent="Endings" unique_id=2055826061]
+position = Vector2(320, 180)
+texture = ExtResource("8_nak7m")
+
+[node name="End8" type="Sprite2D" parent="Endings" unique_id=1401542561]
+position = Vector2(320, 180)

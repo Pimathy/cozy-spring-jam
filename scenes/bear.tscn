@@ -15,7 +15,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ax6ka"]
-size = Vector2(235, 131)
+size = Vector2(204, 131)
 
 [node name="Bear" type="Area2D" unique_id=1293143874]
 script = ExtResource("1_ax6ka")
@@ -25,5 +25,5 @@ position = Vector2(-9.536743e-07, 0)
 sprite_frames = SubResource("SpriteFrames_aixi6")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1666733946]
-position = Vector2(-44.5, 2.5)
+position = Vector2(-29, 2.5)
 shape = SubResource("RectangleShape2D_ax6ka")

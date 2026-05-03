@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://b05u207sdd353"]
+
+[ext_resource type="Script" uid="uid://df5h3ucu5gl6j" path="res://scripts/characters_path.gd" id="1_ax6ka"]
+[ext_resource type="Texture2D" uid="uid://cqan0xr4j17gi" path="res://assets/Festival-goers_npcs.png" id="2_bejd0"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_aixi6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_bejd0")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ax6ka"]
+size = Vector2(321, 184)
+
+[node name="Festival_goers" type="Area2D" unique_id=1293143874]
+script = ExtResource("1_ax6ka")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=961529729]
+position = Vector2(3.8146973e-06, 0)
+scale = Vector2(1.2146798, 1.0212946)
+sprite_frames = SubResource("SpriteFrames_aixi6")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1666733946]
+position = Vector2(-48.5, 46)
+shape = SubResource("RectangleShape2D_ax6ka")
