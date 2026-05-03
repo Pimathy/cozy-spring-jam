@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cbyr505tbpslg"]
+
+[ext_resource type="Script" path="res://scripts/first_decision_character.gd" id="1_ax6ka"]
+[ext_resource type="Texture2D" uid="uid://bgmds6hs2bjbn" path="res://assets/test-bees.png" id="1_lya3d"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ax6ka"]
+atlas = ExtResource("1_lya3d")
+region = Rect2(0, 0, 350, 350)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_aixi6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ax6ka")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Bee" type="Node2D" unique_id=1985334082]
+script = ExtResource("1_ax6ka")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=961529729]
+position = Vector2(2, 3)
+scale = Vector2(0.29142854, 0.24571426)
+sprite_frames = SubResource("SpriteFrames_aixi6")
