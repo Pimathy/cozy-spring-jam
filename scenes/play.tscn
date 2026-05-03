@@ -1,11 +1,13 @@
 [gd_scene format=3 uid="uid://d2o88hjerehqn"]
 
-[ext_resource type="Script" uid="uid://blct82nxtirk3" path="res://scripts/play.gd" id="1_65v2a"]
-[ext_resource type="Script" uid="uid://t78877l8ggk2" path="res://scripts/moving_background.gd" id="1_hsi3f"]
+[ext_resource type="Script" uid="uid://ddu4y6eapg3e2" path="res://scripts/play.gd" id="1_65v2a"]
+[ext_resource type="Script" uid="uid://cwvbrexc5kvas" path="res://scripts/moving_background.gd" id="1_hsi3f"]
 [ext_resource type="PackedScene" uid="uid://dtr1hv6bsqnd6" path="res://scenes/main_character.tscn" id="2_bofkp"]
 [ext_resource type="Texture2D" uid="uid://c6ias76j13u3s" path="res://assets/background.png" id="3_j27tm"]
-[ext_resource type="PackedScene" uid="uid://c3ollojl1qllq" path="res://scenes/bee.tscn" id="5_j27tm"]
-[ext_resource type="PackedScene" path="res://scenes/bear.tscn" id="6_1o7w5"]
+[ext_resource type="PackedScene" uid="uid://dykx01d68tar8" path="res://scenes/bee.tscn" id="5_j27tm"]
+[ext_resource type="PackedScene" uid="uid://bela6341u3vuw" path="res://scenes/bear.tscn" id="6_1o7w5"]
+[ext_resource type="Texture2D" uid="uid://ivu2my2ft34m" path="res://assets/end_2.png" id="7_1o7w5"]
+[ext_resource type="Texture2D" uid="uid://icn52dbu7t2v" path="res://assets/end_7.png" id="8_nak7m"]
 
 [node name="Play" type="Node2D" unique_id=1842588023]
 process_mode = 3
@@ -35,7 +37,7 @@ position = Vector2(674, 169)
 
 [node name="Bear" parent="." unique_id=566187409 instance=ExtResource("6_1o7w5")]
 process_mode = 1
-position = Vector2(1528, 229)
+position = Vector2(1309, 229)
 
 [node name="First_question" type="CanvasLayer" parent="." unique_id=595898812]
 process_mode = 3
@@ -132,3 +134,31 @@ offset_top = 162.0
 offset_right = 404.0
 offset_bottom = 201.0
 text = "NO"
+
+[node name="Endings" type="CanvasLayer" parent="." unique_id=904719289]
+
+[node name="End1" type="Sprite2D" parent="Endings" unique_id=563139065]
+position = Vector2(320, 180)
+
+[node name="End2" type="Sprite2D" parent="Endings" unique_id=1726793971]
+position = Vector2(320, 180)
+texture = ExtResource("7_1o7w5")
+
+[node name="End3" type="Sprite2D" parent="Endings" unique_id=1882627145]
+position = Vector2(320, 180)
+
+[node name="End4" type="Sprite2D" parent="Endings" unique_id=1403971616]
+position = Vector2(320, 180)
+
+[node name="End5" type="Sprite2D" parent="Endings" unique_id=1713093779]
+position = Vector2(320, 180)
+
+[node name="End6" type="Sprite2D" parent="Endings" unique_id=400381559]
+position = Vector2(320, 180)
+
+[node name="End7" type="Sprite2D" parent="Endings" unique_id=439948616]
+position = Vector2(320, 180)
+texture = ExtResource("8_nak7m")
+
+[node name="End8" type="Sprite2D" parent="Endings" unique_id=150283479]
+position = Vector2(320, 180)

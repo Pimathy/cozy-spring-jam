@@ -6,6 +6,7 @@ extends Node2D
 @onready var third = null
 
 var choices = {'first':false, 'second':false, 'third':false}
+var show_ending = false
 
 func _ready():
 	$First_question/Yes.pressed.connect(_on_yes_pressed.bind($First_question/Yes))
@@ -17,6 +18,15 @@ func _ready():
 	
 	$Bee.body_entered.connect(_on_body_entered.bind(bee))
 	$Bear.body_entered.connect(_on_body_entered.bind(bear))
+	
+	$First_question.visible=false
+	$Second_question.visible=false
+	$Third_question.visible=false
+	$Endings.visible=false
+	for ending in $Endings.get_children():
+		ending.visible = false
+	
+	_process(true)
 	
 func _on_body_entered(sender, body: Node2D) -> void:
 	if body == bee and sender == player:
@@ -38,10 +48,13 @@ func _on_yes_pressed(button) -> void:
 	if button.get_parent() == $Second_question:
 		choices.second = true
 		$Second_question.visible = false
+		show_ending = true
 		
 	if button.get_parent() == $Third_question:
 		choices.third = true
 		$Third_question.visible = false
+		show_ending = true
+		
 	bee.get_node("AnimatedSprite2D").play("fly")
 	player.get_node("AnimatedSprite2D").play("move")
 	get_tree().paused = false
@@ -50,14 +63,55 @@ func _on_no_pressed(button) -> void:
 	if button.get_parent() == $First_question:
 		choices.first = false
 		$First_question.visible = false
-		
 	if button.get_parent() == $Second_question:
 		choices.second = false
 		$Second_question.visible = false
+		show_ending = true
 		
 	if button.get_parent() == $Third_question:
 		choices.third = false
 		$Third_question.visible = false
+		show_ending = true
+	
 	bee.get_node("AnimatedSprite2D").play("fly")	
 	player.get_node("AnimatedSprite2D").play("move")
 	get_tree().paused = false
+	
+func _process(delta: float) -> void:
+	if show_ending:
+		get_tree().paused = true
+		$Endings.visible=true
+		
+		if choices.first == true :
+			if choices.second == true :
+				if choices.third == true :
+					# YES / YES / YES
+					$Endings/End1.visible = true
+				elif choices.third == false :
+					# YES / YES / NO
+					$Endings/End2.visible = true
+					
+			if choices.second == false :
+				if choices.third == true :
+					# YES / NO / YES
+					$Endings/End3.visible = true
+				elif choices.third == false :
+					# YES / NO / NO
+					$Endings/End4.visible = true
+					
+		elif choices.first == false :
+			if choices.second == true :
+				if choices.third == true :
+					# NO / YES / YES
+					$Endings/End8.visible = true
+				elif choices.third == false :
+					# NO / YES / NO
+					$Endings/End7.visible = true
+					
+			if choices.second == false :
+				if choices.third == true :
+					# NO / NO / YES
+					$Endings/End6.visible = true
+				elif choices.third == false :
+					# NO / NO / NO
+					$Endings/End5.visible = true
