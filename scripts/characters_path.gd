@@ -12,4 +12,5 @@ func _process(delta: float) -> void:
 	position.x += CHARACTER_SPEED * delta
 
 func _on_animated_sprite_2d_animation_looped() -> void:
-	$AnimatedSprite2D.play("fly")
+	if self == get_parent().get_node("Bee"):
+		$AnimatedSprite2D.play("fly")
