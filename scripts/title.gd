@@ -37,6 +37,7 @@ func _on_controls_pressed() -> void:
 	$Credits_button.visible = false
 	$Start_button.visible = false
 	$Controls_button.visible = false
+	$Spring_festival.visible = false
 
 func _on_back_pressed() -> void:
 	$Credits.visible = false
@@ -44,6 +45,7 @@ func _on_back_pressed() -> void:
 	$Credits_button.visible = true
 	$Start_button.visible = true
 	$Controls_button.visible = true
+	$Spring_festival.visible = true
 	$ClickButton.play()
 
 func _on_h_slider_value_changed(value: float) -> void:

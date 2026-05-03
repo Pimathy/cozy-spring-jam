@@ -17,6 +17,7 @@
 [ext_resource type="Texture2D" uid="uid://blsfs306io6mj" path="res://assets/end_3.png" id="13_yqana"]
 [ext_resource type="Texture2D" uid="uid://chhypppgnylck" path="res://assets/end_5.png" id="15_grj6y"]
 [ext_resource type="Texture2D" uid="uid://c1p88l1syda5h" path="res://assets/end_6.png" id="16_lalcm"]
+[ext_resource type="Texture2D" uid="uid://dq6phsutjg58t" path="res://assets/end_8.png" id="18_b366c"]
 [ext_resource type="AudioStream" uid="uid://kxmang1trm1" path="res://assets/sound/simple_select_sound_after_click.wav" id="18_grj6y"]
 [ext_resource type="Texture2D" uid="uid://bw82km4op15kj" path="res://assets/retry.png" id="18_lalcm"]
 [ext_resource type="AudioStream" uid="uid://dfuhobtwg3wux" path="res://assets/sound/simple_select_movement_sound_hover.wav" id="19_lalcm"]
@@ -485,13 +486,14 @@ vertical_alignment = 1
 [node name="End8" type="Sprite2D" parent="Endings" unique_id=1401542561]
 visible = false
 position = Vector2(320, 180)
+texture = ExtResource("18_b366c")
 metadata/_edit_lock_ = true
 
 [node name="Label" type="Label" parent="Endings/End8" unique_id=661420020]
-offset_left = -315.0
-offset_top = -46.0
-offset_right = 321.0
-offset_bottom = 5.0
+offset_left = -321.0
+offset_top = 129.0
+offset_right = 315.0
+offset_bottom = 180.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("9_efqae")
 theme_override_font_sizes/font_size = 12
