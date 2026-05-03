@@ -1,18 +1,18 @@
 [gd_scene format=3 uid="uid://d2o88hjerehqn"]
 
-[ext_resource type="Script" uid="uid://blct82nxtirk3" path="res://scripts/play.gd" id="1_65v2a"]
-[ext_resource type="Script" uid="uid://t78877l8ggk2" path="res://scripts/moving_background.gd" id="1_hsi3f"]
+[ext_resource type="Script" uid="uid://ddu4y6eapg3e2" path="res://scripts/play.gd" id="1_65v2a"]
+[ext_resource type="Script" uid="uid://cwvbrexc5kvas" path="res://scripts/moving_background.gd" id="1_hsi3f"]
 [ext_resource type="PackedScene" uid="uid://dtr1hv6bsqnd6" path="res://scenes/main_character.tscn" id="2_bofkp"]
 [ext_resource type="Texture2D" uid="uid://c6ias76j13u3s" path="res://assets/background.png" id="3_j27tm"]
 [ext_resource type="PackedScene" uid="uid://dykx01d68tar8" path="res://scenes/bee.tscn" id="5_j27tm"]
 [ext_resource type="PackedScene" uid="uid://bela6341u3vuw" path="res://scenes/bear.tscn" id="6_1o7w5"]
 [ext_resource type="Texture2D" uid="uid://ra6b0xn2n1uu" path="res://assets/Speech_bubble.png" id="7_1o7w5"]
-[ext_resource type="PackedScene" path="res://scenes/festival_goers.tscn" id="7_efqae"]
-[ext_resource type="Texture2D" uid="uid://5atsur3m5us7" path="res://assets/button.png" id="7_nak7m"]
-[ext_resource type="Texture2D" uid="uid://icn52dbu7t2v" path="res://assets/end_7.png" id="8_nak7m"]
-[ext_resource type="FontFile" uid="uid://dw2na18mnnvks" path="res://assets/font/PressStart2P-Regular.ttf" id="9_efqae"]
+[ext_resource type="PackedScene" uid="uid://b05u207sdd353" path="res://scenes/festival_goers.tscn" id="7_efqae"]
+[ext_resource type="Texture2D" uid="uid://c00hvatk0ecgg" path="res://assets/button.png" id="7_nak7m"]
+[ext_resource type="Texture2D" uid="uid://barl8v8h7yc38" path="res://assets/end_7.png" id="8_nak7m"]
+[ext_resource type="FontFile" uid="uid://bfkmcabj8qs40" path="res://assets/font/PressStart2P-Regular.ttf" id="9_efqae"]
 [ext_resource type="Texture2D" uid="uid://qwnbir54csws" path="res://assets/end_1.png" id="11_cd23g"]
-[ext_resource type="Texture2D" uid="uid://ivu2my2ft34m" path="res://assets/end_2.png" id="11_i0842"]
+[ext_resource type="Texture2D" uid="uid://ci5yrl4twicg5" path="res://assets/end_2.png" id="11_i0842"]
 [ext_resource type="Texture2D" uid="uid://jylugwwn446w" path="res://assets/end_4.png" id="12_r6ama"]
 [ext_resource type="Texture2D" uid="uid://blsfs306io6mj" path="res://assets/end_3.png" id="13_yqana"]
 [ext_resource type="Texture2D" uid="uid://chhypppgnylck" path="res://assets/end_5.png" id="15_grj6y"]
@@ -340,18 +340,18 @@ vertical_alignment = 1
 [node name="Endings" type="CanvasLayer" parent="." unique_id=1819591905]
 
 [node name="End1" type="Sprite2D" parent="Endings" unique_id=620423626]
-visible = false
 position = Vector2(320, 180)
 texture = ExtResource("11_cd23g")
 
 [node name="Label" type="Label" parent="Endings/End1" unique_id=1034968630]
 offset_left = -246.0
-offset_top = 141.0
+offset_top = 127.0
 offset_right = 309.0
-offset_bottom = 174.0
+offset_bottom = 178.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = -5
 theme_override_fonts/font = ExtResource("9_efqae")
-theme_override_font_sizes/font_size = 15
+theme_override_font_sizes/font_size = 14
 text = "You arrive at the Spring Festival, 
 which is more joyful than ever."
 horizontal_alignment = 1
@@ -364,12 +364,13 @@ texture = ExtResource("11_i0842")
 
 [node name="Label" type="Label" parent="Endings/End2" unique_id=2089604669]
 offset_left = -246.0
-offset_top = 141.0
+offset_top = 128.0
 offset_right = 309.0
-offset_bottom = 174.0
+offset_bottom = 179.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = -5
 theme_override_fonts/font = ExtResource("9_efqae")
-theme_override_font_sizes/font_size = 15
+theme_override_font_sizes/font_size = 14
 text = "You enjoy a peaceful party 
 with the bees and the magician bear!"
 horizontal_alignment = 1
@@ -382,12 +383,13 @@ texture = ExtResource("13_yqana")
 
 [node name="Label" type="Label" parent="Endings/End3" unique_id=866918246]
 offset_left = -245.0
-offset_top = 129.0
+offset_top = 114.0
 offset_right = 310.0
-offset_bottom = 180.0
+offset_bottom = 196.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = -5
 theme_override_fonts/font = ExtResource("9_efqae")
-theme_override_font_sizes/font_size = 15
+theme_override_font_sizes/font_size = 14
 text = "The bees got jealous of the 
 festival-goers and attacked them. 
 Everyone left the party..."
@@ -405,6 +407,7 @@ offset_top = 128.0
 offset_right = 291.0
 offset_bottom = 179.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = -5
 theme_override_fonts/font = ExtResource("9_efqae")
 theme_override_font_sizes/font_size = 12
 text = "You arrive at the festival where the 
@@ -424,6 +427,7 @@ offset_top = -38.0
 offset_right = 321.0
 offset_bottom = 13.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = -5
 theme_override_fonts/font = ExtResource("9_efqae")
 theme_override_font_sizes/font_size = 12
 text = "You are lost in the forest. 
@@ -433,15 +437,17 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="End6" type="Sprite2D" parent="Endings" unique_id=1392010262]
+visible = false
 position = Vector2(320, 180)
 texture = ExtResource("16_lalcm")
 
 [node name="Label" type="Label" parent="Endings/End6" unique_id=1487008908]
 offset_left = -317.0
-offset_top = 129.0
+offset_top = 107.0
 offset_right = 319.0
-offset_bottom = 180.0
+offset_bottom = 179.0
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/line_spacing = -4
 theme_override_fonts/font = ExtResource("9_efqae")
 theme_override_font_sizes/font_size = 12
 text = "When you arrive at the festival, 

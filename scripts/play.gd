@@ -45,6 +45,7 @@ func _on_body_entered(sender, body: Node2D) -> void:
 		$First_question.visible = true
 		
 	if body == bear and sender == player:
+		bear.get_node("AnimatedSprite2D").play("idle")
 		player.get_node("AnimatedSprite2D").play("idle")
 		get_tree().paused = true
 		$Second_question.visible = true
@@ -70,6 +71,7 @@ func _on_yes_pressed(button) -> void:
 		show_ending = true
 		
 	bee.get_node("AnimatedSprite2D").play("fly")
+	bear.get_node("AnimatedSprite2D").play("walk")
 	player.get_node("AnimatedSprite2D").play("move")
 	get_tree().paused = false
 
@@ -89,6 +91,7 @@ func _on_no_pressed(button) -> void:
 		show_ending = true
 		
 	bee.get_node("AnimatedSprite2D").play("fly")	
+	bear.get_node("AnimatedSprite2D").play("walk")
 	player.get_node("AnimatedSprite2D").play("move")
 	get_tree().paused = false
 
