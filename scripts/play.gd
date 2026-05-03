@@ -49,6 +49,7 @@ func _on_body_entered(sender, body: Node2D) -> void:
 		$Third_question.visible = true
 
 func _on_yes_pressed(button) -> void:
+	$ClickButton.play()
 	if button.get_parent() == $First_question:
 		choices.first = true
 		$First_question.visible = false
@@ -67,6 +68,7 @@ func _on_yes_pressed(button) -> void:
 	get_tree().paused = false
 
 func _on_no_pressed(button) -> void:
+	$ClickButton.play()
 	if button.get_parent() == $First_question:
 		choices.first = false
 		$First_question.visible = false
@@ -122,3 +124,9 @@ func _process(delta: float) -> void:
 				elif choices.third == false :
 					# NO / NO / NO
 					$Endings/End5.visible = true
+
+func _on_yes_mouse_entered() -> void:
+	$MouseButton.play()
+
+func _on_no_mouse_entered() -> void:
+	$MouseButton.play()

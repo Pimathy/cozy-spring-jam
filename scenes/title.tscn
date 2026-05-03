@@ -1,12 +1,14 @@
 [gd_scene format=3 uid="uid://dsttwynktih2x"]
 
-[ext_resource type="Script" uid="uid://cb2pswflx0pw4" path="res://scripts/title.gd" id="1_pyl7j"]
+[ext_resource type="Script" uid="uid://cq5rpm7q2ixaq" path="res://scripts/title.gd" id="1_pyl7j"]
 [ext_resource type="Texture2D" uid="uid://cwyxvija7rxto" path="res://assets/title_screen_menu_screen.png" id="2_4rr2b"]
 [ext_resource type="Texture2D" uid="uid://c4akj8wfeuo0a" path="res://assets/sound_icon.png" id="3_4rr2b"]
 [ext_resource type="Texture2D" uid="uid://byw73q3vockse" path="res://assets/credits.png" id="3_b3w7a"]
-[ext_resource type="Texture2D" uid="uid://c00hvatk0ecgg" path="res://assets/button.png" id="3_ia1n6"]
+[ext_resource type="Texture2D" uid="uid://5atsur3m5us7" path="res://assets/button.png" id="3_ia1n6"]
 [ext_resource type="Texture2D" uid="uid://s32v2lwtk0w0" path="res://assets/pink_button.png" id="5_hiwto"]
-[ext_resource type="FontFile" uid="uid://bfkmcabj8qs40" path="res://assets/font/PressStart2P-Regular.ttf" id="6_yql1r"]
+[ext_resource type="FontFile" uid="uid://dw2na18mnnvks" path="res://assets/font/PressStart2P-Regular.ttf" id="6_yql1r"]
+[ext_resource type="AudioStream" uid="uid://kxmang1trm1" path="res://assets/sound/simple_select_sound_after_click.wav" id="8_hiwto"]
+[ext_resource type="AudioStream" uid="uid://dfuhobtwg3wux" path="res://assets/sound/simple_select_movement_sound_hover.wav" id="9_w65of"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kpexm"]
 
@@ -207,8 +209,18 @@ theme_override_fonts/font = ExtResource("6_yql1r")
 theme_override_font_sizes/font_size = 25
 text = "Sound Settings"
 
+[node name="ClickButton" type="AudioStreamPlayer" parent="." unique_id=1780693391]
+stream = ExtResource("8_hiwto")
+volume_db = 24.0
+
+[node name="MouseButton" type="AudioStreamPlayer" parent="." unique_id=751514263]
+stream = ExtResource("9_w65of")
+
+[connection signal="mouse_entered" from="Start_button" to="." method="_on_start_button_mouse_entered"]
 [connection signal="pressed" from="Start_button" to="." method="_on_start_pressed"]
+[connection signal="mouse_entered" from="Credits_button" to="." method="_on_credits_button_mouse_entered"]
 [connection signal="pressed" from="Credits_button" to="." method="_on_credits_pressed"]
+[connection signal="mouse_entered" from="Controls_button" to="." method="_on_controls_button_mouse_entered"]
 [connection signal="pressed" from="Controls_button" to="." method="_on_controls_pressed"]
 [connection signal="pressed" from="Credits/Back" to="." method="_on_back_pressed"]
 [connection signal="pressed" from="Controls/Back" to="." method="_on_back_pressed"]

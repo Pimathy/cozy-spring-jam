@@ -1,22 +1,24 @@
 [gd_scene format=3 uid="uid://d2o88hjerehqn"]
 
-[ext_resource type="Script" uid="uid://ddu4y6eapg3e2" path="res://scripts/play.gd" id="1_65v2a"]
-[ext_resource type="Script" uid="uid://cwvbrexc5kvas" path="res://scripts/moving_background.gd" id="1_hsi3f"]
+[ext_resource type="Script" uid="uid://blct82nxtirk3" path="res://scripts/play.gd" id="1_65v2a"]
+[ext_resource type="Script" uid="uid://t78877l8ggk2" path="res://scripts/moving_background.gd" id="1_hsi3f"]
 [ext_resource type="PackedScene" uid="uid://dtr1hv6bsqnd6" path="res://scenes/main_character.tscn" id="2_bofkp"]
 [ext_resource type="Texture2D" uid="uid://c6ias76j13u3s" path="res://assets/background.png" id="3_j27tm"]
 [ext_resource type="PackedScene" uid="uid://dykx01d68tar8" path="res://scenes/bee.tscn" id="5_j27tm"]
 [ext_resource type="PackedScene" uid="uid://bela6341u3vuw" path="res://scenes/bear.tscn" id="6_1o7w5"]
 [ext_resource type="Texture2D" uid="uid://ra6b0xn2n1uu" path="res://assets/Speech_bubble.png" id="7_1o7w5"]
-[ext_resource type="PackedScene" uid="uid://b05u207sdd353" path="res://scenes/festival_goers.tscn" id="7_efqae"]
-[ext_resource type="Texture2D" uid="uid://c00hvatk0ecgg" path="res://assets/button.png" id="7_nak7m"]
-[ext_resource type="Texture2D" uid="uid://barl8v8h7yc38" path="res://assets/end_7.png" id="8_nak7m"]
-[ext_resource type="FontFile" uid="uid://bfkmcabj8qs40" path="res://assets/font/PressStart2P-Regular.ttf" id="9_efqae"]
+[ext_resource type="PackedScene" path="res://scenes/festival_goers.tscn" id="7_efqae"]
+[ext_resource type="Texture2D" uid="uid://5atsur3m5us7" path="res://assets/button.png" id="7_nak7m"]
+[ext_resource type="Texture2D" uid="uid://icn52dbu7t2v" path="res://assets/end_7.png" id="8_nak7m"]
+[ext_resource type="FontFile" uid="uid://dw2na18mnnvks" path="res://assets/font/PressStart2P-Regular.ttf" id="9_efqae"]
 [ext_resource type="Texture2D" uid="uid://qwnbir54csws" path="res://assets/end_1.png" id="11_cd23g"]
-[ext_resource type="Texture2D" uid="uid://ci5yrl4twicg5" path="res://assets/end_2.png" id="11_i0842"]
+[ext_resource type="Texture2D" uid="uid://ivu2my2ft34m" path="res://assets/end_2.png" id="11_i0842"]
 [ext_resource type="Texture2D" uid="uid://jylugwwn446w" path="res://assets/end_4.png" id="12_r6ama"]
 [ext_resource type="Texture2D" uid="uid://blsfs306io6mj" path="res://assets/end_3.png" id="13_yqana"]
 [ext_resource type="Texture2D" uid="uid://chhypppgnylck" path="res://assets/end_5.png" id="15_grj6y"]
 [ext_resource type="Texture2D" uid="uid://c1p88l1syda5h" path="res://assets/end_6.png" id="16_lalcm"]
+[ext_resource type="AudioStream" uid="uid://kxmang1trm1" path="res://assets/sound/simple_select_sound_after_click.wav" id="18_grj6y"]
+[ext_resource type="AudioStream" uid="uid://dfuhobtwg3wux" path="res://assets/sound/simple_select_movement_sound_hover.wav" id="19_lalcm"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_efqae"]
 
@@ -482,3 +484,16 @@ the Bear Magician turns
 the festival-goers into the game developers!"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="ClickButton" type="AudioStreamPlayer2D" parent="." unique_id=336021399]
+stream = ExtResource("18_grj6y")
+
+[node name="MouseButton" type="AudioStreamPlayer" parent="." unique_id=2121598012]
+stream = ExtResource("19_lalcm")
+
+[connection signal="mouse_entered" from="First_question/Yes" to="." method="_on_yes_mouse_entered"]
+[connection signal="mouse_entered" from="First_question/No" to="." method="_on_no_mouse_entered"]
+[connection signal="mouse_entered" from="Second_question/Yes" to="." method="_on_yes_mouse_entered"]
+[connection signal="mouse_entered" from="Second_question/No" to="." method="_on_no_mouse_entered"]
+[connection signal="mouse_entered" from="Third_question/Yes" to="." method="_on_yes_mouse_entered"]
+[connection signal="mouse_entered" from="Third_question/No" to="." method="_on_no_mouse_entered"]
