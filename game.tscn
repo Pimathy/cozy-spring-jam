@@ -1,6 +1,14 @@
 [gd_scene format=3 uid="uid://dl74ug6gukr08"]
 
-[ext_resource type="Script" uid="uid://dfar1ujtwc7sj" path="res://game.gd" id="1_80nbo"]
+[ext_resource type="Script" uid="uid://b6lvmgqufg653" path="res://game.gd" id="1_80nbo"]
+[ext_resource type="AudioStream" uid="uid://d1byeilwgidpb" path="res://assets/sound/cozy_spring_jam_forest_wonder.wav" id="2_e2o6t"]
 
 [node name="Game" type="Node2D" unique_id=14195328]
 script = ExtResource("1_80nbo")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1319368787]
+process_mode = 3
+stream = ExtResource("2_e2o6t")
+autoplay = true
+
+[connection signal="finished" from="AudioStreamPlayer" to="." method="_on_audio_stream_player_finished"]
