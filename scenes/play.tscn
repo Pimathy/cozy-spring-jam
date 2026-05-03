@@ -360,6 +360,7 @@ text = "You arrive at the Spring Festival,
 which is more joyful than ever."
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_lock_ = true
 
 [node name="End2" type="Sprite2D" parent="Endings" unique_id=1529777519]
 visible = false
@@ -380,6 +381,7 @@ text = "You enjoy a peaceful party
 with the bees and the magician bear!"
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_lock_ = true
 
 [node name="End3" type="Sprite2D" parent="Endings" unique_id=443620718]
 visible = false
@@ -401,6 +403,7 @@ festival-goers and attacked them.
 Everyone left the party..."
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_lock_ = true
 
 [node name="End4" type="Sprite2D" parent="Endings" unique_id=1726566505]
 visible = false
@@ -422,6 +425,7 @@ bees convince the
 festival-goers to dress up as bees!"
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_lock_ = true
 
 [node name="End5" type="Sprite2D" parent="Endings" unique_id=1782210257]
 visible = false
@@ -443,6 +447,7 @@ This is probably because you only went
 straight ahead from the beginning."
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_lock_ = true
 
 [node name="End6" type="Sprite2D" parent="Endings" unique_id=1392010262]
 visible = false
@@ -464,6 +469,7 @@ everything has already been destroyed
 by the animals you rejected."
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_lock_ = true
 
 [node name="End7" type="Sprite2D" parent="Endings" unique_id=2055826061]
 visible = false
@@ -482,9 +488,9 @@ theme_override_font_sizes/font_size = 12
 text = "You decide to have tea with the magician bear."
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_lock_ = true
 
 [node name="End8" type="Sprite2D" parent="Endings" unique_id=1401542561]
-visible = false
 position = Vector2(320, 180)
 texture = ExtResource("18_b366c")
 metadata/_edit_lock_ = true
@@ -502,6 +508,7 @@ the Bear Magician turns
 the festival-goers into the game developers!"
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_lock_ = true
 
 [node name="Retry" type="Button" parent="Endings" unique_id=186728373]
 offset_left = 7.0
