@@ -29,6 +29,9 @@ func _on_credits_pressed() -> void:
 	# shows the "Credit" rectangle
 	$ClickButton.play()
 	$Credits.visible = true
+	$Credits_button.visible = false
+	$Start_button.visible = false
+	$Controls_button.visible = false
 
 func _on_controls_pressed() -> void:
 	# shows the "Controls" rectangle
