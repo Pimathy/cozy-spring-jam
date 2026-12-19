@@ -25,8 +25,8 @@ Can you find them all?
 * Tools: Krita, (music ?)
 
 ## Team
-* Game designer : [LysaDEL]([link](https://itch.io/profile/lysadel))
-* Artist : [AmazingTomato](https://itch.io/profile/amazing-tomato))
+* Game designer : [LysaDEL](https://itch.io/profile/lysadel)
+* Artist : [AmazingTomato](https://itch.io/profile/amazing-tomato)
 * Composer : [themufnguy](https://themufnguy.itch.io/)
 * Developers : [MinaMouse](https://minamouse.itch.io/), [Pim109](https://pim109.itch.io/)
 
