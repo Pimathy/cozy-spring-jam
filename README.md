@@ -1,4 +1,4 @@
-# Game Jam Project: [The spring festival]([link](https://pim109.itch.io/the-spring-festival))
+# Game Jam Project: [The spring festival](https://pim109.itch.io/the-spring-festival)
 
 ## Overview
 The Spring Festival is open!
