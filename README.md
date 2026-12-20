@@ -22,7 +22,7 @@ Can you find them all?
 ## Built With
 * Engine: Godot
 * Languages: GDScript
-* Tools: Krita, (music ?)
+* Tools: Krita
 
 ## Team
 * Game designer : [LysaDEL](https://itch.io/profile/lysadel)
@@ -31,6 +31,6 @@ Can you find them all?
 * Developers : [MinaMouse](https://minamouse.itch.io/), [Pim109](https://pim109.itch.io/)
 
 ## Screenshots
-<img width="1919" height="1079" alt="Capture d&#39;écran 2026-12-19 115557" src="https://github.com/user-attachments/assets/88d0418b-98c0-40e2-a4a9-67470691146d" />
-<img width="1919" height="1079" alt="Capture d&#39;écran 2026-12-19 115622" src="https://github.com/user-attachments/assets/bd66e017-cf87-4510-b7ca-fb932cf11f77" />
-<img width="1919" height="1079" alt="Capture d&#39;écran 2026-12-19 115643" src="https://github.com/user-attachments/assets/2e77357e-a349-4ba3-bd8b-ce0f09818e03" />
+<img width="1919" height="1079" alt="Title Screen" src="https://github.com/user-attachments/assets/88d0418b-98c0-40e2-a4a9-67470691146d" />
+<img width="1919" height="1079" alt="Gameplay" src="https://github.com/user-attachments/assets/bd66e017-cf87-4510-b7ca-fb932cf11f77" />
+<img width="1919" height="1079" alt="Ending 1" src="https://github.com/user-attachments/assets/2e77357e-a349-4ba3-bd8b-ce0f09818e03" />
